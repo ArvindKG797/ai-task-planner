@@ -1,7 +1,7 @@
 ## Structure
 
+```
 ai_task_planner/
-
 │
 ├── data/
 │   ├── tasks.csv
@@ -23,3 +23,4 @@ ai_task_planner/
 ├── main.py
 ├── requirements.txt
 └── README.md
+```
