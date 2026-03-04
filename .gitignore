@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Backup files
+*.bak
+
+# Databases
+*.db
+
+# AI index files
+*.faiss
+
+# OS files
+.DS_Store
