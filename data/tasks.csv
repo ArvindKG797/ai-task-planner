@@ -1,0 +1,4 @@
+Task ID,Task Name,Description,Requested By,Skill Set Required,Start Date,End Date,Deadline,Status,Priority,Assigned To,Group,Complexity
+T-001,Build Dashboard,Create an interactive reporting dashboard in React.,Manager A,"React,Data Visualization,Excel",2025-10-09,2025-10-14,2025-10-15,Pending,,,Frontend,Medium
+T-002,Write API Docs,Document backend endpoints and data contracts.,Product Lead,"Writing,API,Markdown",2025-10-10,2025-10-13,2025-10-13,Next,,,Docs,Low
+T-003,Model Training,Train offline model for task-priority prediction.,ML Lead,"Python,ML,Data",2025-10-11,2025-10-21,2025-10-19,Pending,,,ML,High

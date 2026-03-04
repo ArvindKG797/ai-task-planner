@@ -1,0 +1,32 @@
+DB_HOST = "localhost"
+DB_NAME = "Details"
+DB_USER = "postgres"
+DB_PASSWORD = "arvind"
+
+TASK_TABLE = "tasks"
+TASK_COLUMNS = {
+    "task_id": "Task_Id", 
+    "assigned_to": "Assigned_To", 
+    "deadline": "Deadline",
+    "priority": "Priority",
+    "skills_required": "Skills_Required",
+    "description": "Description"
+}
+
+USER_TABLE = "employees"
+USER_COLUMNS = {
+    "emp_id": "Emp_ID",
+    "name": "Name",
+    "skillset": "Skillset",
+    "current_tasks": "Current_Tasks" 
+}
+
+LOG_TABLE = "output"  
+LOG_COLUMNS = {
+    "log_id": "log_id",    
+    "task_id": "Task_ID",  
+    "emp_id": "emp_id",       
+    "assignment_date": "assigned_date",
+    "ai_suggestion_rank": "ai_rank",
+    "ai_explanation": "ai_explanation"
+}

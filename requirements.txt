@@ -1,0 +1,8 @@
+pandas
+openpyxl
+python-dateutil
+pandas
+faiss-cpu
+requests
+psycopg2
+sqlalchemy

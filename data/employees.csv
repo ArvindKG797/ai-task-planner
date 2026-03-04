@@ -1,0 +1,4 @@
+Name,Skills,Availability_hours_per_week,Workload_percent,Group
+Rahul,"React,JavaScript,Excel",30,40,Frontend
+Neha,"Writing,API,Markdown,Excel",20,20,Docs
+Arjun,"Python,ML,Data,SQL",35,70,ML
